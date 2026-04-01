@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "77704039665",
+    "project_id": "atiko-healthcare",
+    "storage_bucket": "atiko-healthcare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77704039665:android:a5b7fa80c2198710c66d50",
+        "android_client_info": {
+          "package_name": "com.atiko.patient"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "77704039665-9grm24feovgbis9id9mhf0lskkfqt3st.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.atiko.patient",
+            "certificate_hash": "846b6d3ba71d869c43759204a347d1027f3c5e78"
+          }
+        },
+        {
+          "client_id": "77704039665-mjh6ok166hvo50f842hvmll1bcg2ep47.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAg89UdwAdIJzW0-XB9EW0o0Uj_kb0xsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "77704039665-mjh6ok166hvo50f842hvmll1bcg2ep47.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
